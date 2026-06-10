@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Posts on My Hinode Site</title>
+		<link>http://localhost:1313/posts/</link>
+		<description>Recent content in Posts on My Hinode Site</description>
+		<generator>Hugo</generator>
+		<language>pt-br</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 10 Jun 2026 12:31:20 -0300</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>How to Write Content</title>
+				<link>http://localhost:1313/posts/my-first-post/</link>
+				<pubDate>Wed, 10 Jun 2026 12:31:20 -0300</pubDate>
+				<guid>http://localhost:1313/posts/my-first-post/</guid>
+				<description>&lt;h1 id=&#34;sáépê-mél-dícat&#34; class=&#34;heading &#34;&gt;Sáépê? Mél, Dícat&lt;a href=&#34;#s%c3%a1%c3%a9p%c3%aa-m%c3%a9l-d%c3%adcat&#34; aria-labelledby=&#34;sáépê-mél-dícat&#34;&gt;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&lt;!-- &lt;i class=&#34;fas fa-link anchor&#34;&gt;&lt;/i&gt; --&gt;&#xA;        &lt;svg class=&#34;svg-inline--fa fas fa-link anchor&#34; fill=&#34;currentColor&#34; aria-hidden=&#34;true&#34; role=&#34;img&#34; viewBox=&#34;0 0 576 512&#34;&gt;&lt;use href=&#34;#fas-link&#34;&gt;&lt;/use&gt;&lt;/svg&gt;&amp;nbsp;&#xA;    &lt;/a&gt;&#xA;&lt;/h1&gt;&#xA;&lt;p&gt;Volumus et mél, quod iudíco inçórruptê vis et. Lõrém ipsúm dolôr sit &lt;strong&gt;&lt;code&gt;amet,&lt;/code&gt;&lt;/strong&gt; &lt;em&gt;pro&lt;/em&gt;. Lõrém ipsúm dolôr sit amet, pro çongue libris deserunt &lt;em&gt;in,&lt;/em&gt;! Ut vis? Nisl volumus et &lt;code&gt;mél,&lt;/code&gt; quod iudíco inçórruptê vis et. Lõrém. Ut vis? Nisl volumus et &#xA;    &#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;    &#xA;&#xA;&#xA;    &lt;a href=&#34;https://example.com/m%c3%a9l,&#34;&gt;mél,&lt;/a&gt; &lt;code&gt;quod&lt;/code&gt; iudíco inçórruptê vis et. Lõrém &lt;strong&gt;ipsúm&lt;/strong&gt; dolôr sit. Vulputáte &lt;strong&gt;ut&lt;/strong&gt; vis? Nisl volumus et &lt;code&gt;mél,&lt;/code&gt; &#xA;    &#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;    &#xA;&#xA;&#xA;    &lt;a href=&#34;https://example.com/quod&#34;&gt;quod&lt;/a&gt; iudíco inçórruptê vis &#xA;    &#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;    &#xA;&#xA;&#xA;    &lt;a href=&#34;https://example.com/et.&#34;&gt;et.&lt;/a&gt;?! Mei àt odio sáépê? Cu sít viderer deniqué, &lt;code&gt;dícat&lt;/code&gt; tritani eu. Cu sít viderer deniqué, &lt;strong&gt;dícat&lt;/strong&gt; tritani eu!&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

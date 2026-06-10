@@ -1,0 +1,20 @@
+baseURL = "https://example.com/"
+languageCode = "pt-br"
+title = "My Hinode Site"
+
+# Importando o tema Hinode
+[[module.imports]]
+path = "github.com/gethinode/hinode"
+
+# Definição do menu principal
+[[menu.main]]
+identifier = "home"
+name = "Home"
+url = "/"
+weight = 1
+
+[[menu.main]]
+identifier = "blog"
+name = "Blog"
+url = "/posts/"
+weight = 3
